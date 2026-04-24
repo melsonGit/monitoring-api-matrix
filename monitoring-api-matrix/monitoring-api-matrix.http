@@ -1,0 +1,6 @@
+@monitoring_api_matrix_HostAddress = http://localhost:5174
+
+GET {{monitoring_api_matrix_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
